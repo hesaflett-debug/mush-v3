@@ -1,0 +1,36 @@
+{
+  "channels": {
+    "1508205157152854137": {
+      "channelId": "1508205157152854137",
+      "channelName": "hannah",
+      "channelDisplayName": "hannah",
+      "nomFiche": "hannah",
+      "createCategoryId": "1504183820193370142",
+      "moveCategory1Id": "1508178663756136468",
+      "moveCategory2Id": "1508178691719561318",
+      "ficheMessageId": "1508206569806889110",
+      "controlMessageId": "1508206571832737905",
+      "ficheId": "20260524-B4WK",
+      "createdBy": "474184246534078464",
+      "createdByTag": "elkebzz",
+      "createdAt": "2026-05-24T20:34:27.717Z",
+      "updatedAt": "2026-05-24T20:35:35.640Z",
+      "status": "created",
+      "data": {
+        "nomDs": "hhannah_vasquez11@gmx.us",
+        "emailDs": "LisaTaylor7360@outlook.com",
+        "mdpDs": "TG7lta2QeIpnV4u6",
+        "nomCaz": "Hannah Taylor",
+        "emailCaz": "LisaTaylor7360@outlook.com",
+        "mdpCaz": "TG7lta2QeIpnV4u6",
+        "usdcAdr": "0x09526dDd41F2cE642aF8Ce4795ceEC622d7910fC",
+        "statut": "email a donné au slp du serv"
+      },
+      "updatedBy": "474184246534078464"
+    }
+  },
+  "benefices": {
+    "messageId": "1508204814687797450",
+    "total": 0
+  }
+}
